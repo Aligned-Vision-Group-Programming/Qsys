@@ -35,9 +35,9 @@ push SetBooleanStateOff
 push ToggleBooleanState
 {
     if(BooleanState)
-        booleanControl.SetBoolean(true);
-    else
         booleanControl.SetBoolean(false);
+    else
+        booleanControl.SetBoolean(true);
 }
 
 push MomentaryBooleanPress
