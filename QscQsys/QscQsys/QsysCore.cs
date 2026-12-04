@@ -800,7 +800,7 @@ namespace QscQsys
                         if (changeResult.Component != null)
                         {
                             _logger.PrintLine("Found component {0} change", changeResult.Component);
-                            _logger.PrintLine("--Name={0}, Value=[1}, Position={2}, String={3}", changeResult.Name, changeResult.Value, changeResult.Position, changeResult.String);
+                            _logger.PrintLine("--Name={0}, Value={1}, Position={2}, String={3}", changeResult.Name, changeResult.Value, changeResult.Position, changeResult.String);
 
                             var choices = changeResult.Choices != null ? changeResult.Choices.ToList() : new List<string>();
 
